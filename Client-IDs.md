@@ -1,4 +1,8 @@
-# How to get a client id
+#Client IDs
+
+If you encounter errors looking like: `"Couldn't find quality: chunked"` you might have to use your own client-id.
+
+## Getting a client id
 * Open any twitch video
 * Open the browser debugger with f12
 * Reload the page
@@ -10,7 +14,7 @@
 
 ![](https://i.imgur.com/VDTi6j1.png)
 
-# How to use client id in concat
+## Using a client id
 
 * Add `-vod="your-vod-number"` as normal
 * Add `-client-id="your-client-id"` afterwards
