@@ -1,4 +1,4 @@
-If you encounter errors like: `"Couldn't find quality: chunked"` you might have to use your own client-id from your browser while viewing the Twitch VOD.
+If you encounter errors like: `"Couldn't find quality: chunked"` you might have to use your own client-id from your browser while viewing a Twitch VOD.
 
 ## Getting a client id
 * Open any twitch video
