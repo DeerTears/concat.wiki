@@ -1,4 +1,4 @@
-You have to call concat from the console. Calling `concat.exe` -help will show a list of all options.
+You have to call concat from the console. Calling `concat.exe -help` will show a list of all options.
 
 As an example of entering parameters, `-vod string` would be written as `-vod="1234567"`.
 
