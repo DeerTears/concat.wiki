@@ -1,6 +1,4 @@
-# Client IDs
-
-If you encounter errors looking like: `"Couldn't find quality: chunked"` you might have to use your own client-id.
+If you encounter errors like: `"Couldn't find quality: chunked"` you might have to use your own client-id.
 
 ## Getting a client id
 * Open any twitch video
