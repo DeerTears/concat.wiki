@@ -2,17 +2,17 @@
 * Open any twitch video
 * Open the browser debugger with f12
 * Reload the page
-* Go to the network tab in the debugger
-* Search for "api comments"
+* Go to the network tab
+* Search/filter for "api comments"
 * Click on any of requests with GET
 * Scroll down to the request headers
 * Select client-id  
 
 ![](https://i.imgur.com/VDTi6j1.png)
 
-# Use client id in concat
+# How to use client id in concat
 
-* Add -vod="your-vod-number" as normal
+* Add `-vod="your-vod-number"` as normal
 * Add `-client-id="your-client-id"` afterwards
 
 The default client id is `aokchnui2n8q38g0vezl9hq6htzy4c`, and would be called in concat as `-client-id="aokchnui2n8q38g0vezl9hq6htzy4c"`.
